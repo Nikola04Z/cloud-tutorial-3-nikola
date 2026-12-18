@@ -14,7 +14,7 @@ from flask import Flask, jsonify, render_template_string
 app = Flask(__name__)
 app.json.sort_keys = False   # keep the JSON keys in the order we wrote them
 
-MESSAGE = "Nikola's first container"
+MESSAGE = "Nikola's first changed container"
 
 
 def where_am_i():
